@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sidekick YT — Download</title>
+  <style>
+    :root {
+      --bg: #0c0d10;
+      --surface: #13151a;
+      --line: #232730;
+      --text: #f3f4f6;
+      --muted: #9aa0ad;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.55;
+      padding: 28px 18px 64px;
+    }
+
+    .wrap {
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 38px;
+    }
+
+    .brand {
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+    }
+
+    .badge {
+      font-size: 12px;
+      color: var(--muted);
+      padding: 4px 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--surface);
+    }
+
+    .hero {
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: clamp(28px, 5vw, 38px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+      margin-bottom: 12px;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 540px;
+      margin-bottom: 22px;
+    }
+
+    .dl-btn {
+      display: inline-block;
+      background: linear-gradient(180deg, #f44646 0%, #c81e1e 100%);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 14.5px;
+      padding: 12px 22px;
+      border-radius: 8px;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    }
+
+    .dl-btn:hover {
+      filter: brightness(1.07);
+    }
+
+    .note {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+
+    .block {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .block:last-of-type {
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .desc {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+
+    .video-box {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .video-box iframe,
+    .video-box video {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    ol {
+      padding-left: 18px;
+      color: #d6dae2;
+      font-size: 14px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    code {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 12.5px;
+    }
+
+    footer {
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">SIDEKICK YT</div>
+      <div class="badge">Studio Dark • Browser Side Panel</div>
+    </header>
+
+    <section class="hero">
+      <h1>Turn raw clips into ready-to-post titles and descriptions.</h1>
+      <p class="sub">
+        A minimal side-panel workspace for YouTube creators. Pick your vibe, generate titles and a description with your saved links, and copy straight into your upload flow.
+      </p>
+      <a class="dl-btn" href="./sidekick%20compress.zip" download>Download Sidekick YT (.zip)</a>
+      <div class="note">Free download • Bring your own Gemini API key in Settings</div>
+    </section>
+
+    <section class="block">
+      <h2>30-Second API Key Setup Guide</h2>
+      <p class="desc">
+        Don't have a Gemini API key yet? Watch this quick walkthrough, create a key in Google AI Studio, and paste it into Sidekick YT &rarr; Settings.
+      </p>
+      <div class="video-box">
+        <!-- Replace VIDEO_ID with your YouTube video ID -->
+        <iframe
+          src="https://www.youtube.com/embed/VIDEO_ID"
+          title="How to set up your Gemini API key"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </section>
+
+    <section class="block">
+      <h2>How to Install &amp; Set Up</h2>
+      <ol>
+        <li>Download the <code>.zip</code> file above and extract/unzip it into a folder on your computer.</li>
+        <li>Open <code>edge://extensions</code> (or <code>chrome://extensions</code>) and enable <strong>Developer mode</strong>.</li>
+        <li>Click <strong>Load unpacked</strong> and select the unzipped extension folder.</li>
+        <li>Open <strong>Sidekick YT</strong> in your side panel, watch the video above if needed, and paste your Gemini API key in <strong>Settings</strong>.</li>
+      </ol>
+    </section>
+
+    <footer>
+      <span>Sidekick YT</span>
+      <span>Requires a Gemini API key for generation</span>
+    </footer>
+  </div>
+</body>
+</html>
